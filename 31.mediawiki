@@ -1,0 +1,146 @@
+<table>
+  <thead>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[wiki|https://github.com/chetabahana/chetabahana.github.io/wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[30#Manuscript|:arrow_backward:]] [[30#Manuscript|Prev]]</th>
+      <th>[[0#Manuscript|:repeat:]] [[0#Manuscript|Base]]</th>
+      <th>[[32#Manuscript|Next]] [[32#Manuscript|:arrow_forward:]]</th>
+      <th>[[123#Manuscript|Last]] [[123#Manuscript|:fast_forward:]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
+    </tr>
+  </tbody>
+</table>
+
+Berikut ''[[pemetaan (mapping)|https://github.com/chetabahana/chetabahana.github.io/wiki/31]]'' angka '''''[[Tigapuluh Satu (31)|https://github.com/chetabahana/flowchart/search?q=%22tigapuluh+satu%2831%29%21&type=Wikis]]''''' kedalam ''[[piramida data|https://github.com/chetabahana/chetabahana.github.io/blob/master/_data/_feeds/_section/_skema/flowchart.json]]'' dari ''[[diagram|https://chetabahana.github.io/#chetabahana-skema?pad=1]]'' berupa [[konsep|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Metode]], detil ''[[bagan|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#Metode]]'' dan ''[[modul²|https://github.com/chetabahana/flowchart/tree/gh-pages]]'' yang dipakai sebagai dasar ''[[pemrograman|https://github.com/chetabahana/chetabahana.github.io/wiki/139#manuscript]]''.
+
+__TOC__
+
+==Skema==
+
+; 114 = 111 + 3
+
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/wpt/wiki]]
+
+[[Bentuk#Skema|<img src=https://user-images.githubusercontent.com/36441664/103138448-52883980-4705-11eb-85e6-5128c632f612.png>]]
+
+Berikut ini keistimewaan ''[[secara umum|https://github.com/chetabahana/chetabahana.github.io/wiki/31#Skema]]'':
+
+''<blockquote>
+* 31 adalah angka pentagonal terpusat
+* 31 = 11th prime = (5th prime)th prime
+* The only prime of the form n^5-1.
+* π(π(π(π(31))))=2 is prime, π(π(π(31)))=3 is prime and π(π(31))=5 is prime.
+* π³ is close to 31.
+* 7 + 11 + 13 = 31
+* 3 + 1 = 4 and (4!/.4 + sqrt(4))/sqrt(4) = 31
+* The smallest prime that can be represented as the sum of two triangular numbers in two different ways (21 + 10 and 28 + 3)
+* The prime number 31 is also a repunit in three different bases: 31 is 11111 in base 2; it is 111 in base 5, and it is 11 in base 30.
+* 31111111111111111111111111111111/31 is prime. The numerator has 31 1's
+* The sum of 31 primes starting with 31 of every 31th prime is prime.
+* A repunit of 31 ones is a prime number in base 31. 
+</blockquote>''
+
+Berikut ini keistimewaan ''[[spesifik|https://primes.utm.edu/curios/page.php/31.html]]'' ke Skema 111+3
+
+''<blockquote>
+* The angle covered by the diameter of the '''full moon''' is about 31 arcminutes
+* A computer simulation of '''[[cosmic voids|https://astronomynow.com/2016/08/12/astronomers-use-cosmic-voids-to-study-the-universe/]]'''
+that pervade our universe?
+```json
+o                             o                             o                             o  
+               o                             o                             o                 
+                        o                             o                             o        
+                           o                             o                                   
+                        o                             o                                      
+               o                             o                             o     o           
+      o                       o                             o                 o              
+   o     o                             o                             o                 o     
+                                           o                                                   
+                                       o                                                     
+o           o                 o                             o     o                       o  
+                     o                       o                 o                             
+                  o     o                             o                 o           o        
+                                                                                             
+                                                                                             
+               o           o                 o     o                       o     o           
+      o                             o                                         o              
+ o     o                       o     o                 o           o                 o   
+                                                                                            
+                                                         o                                   
+o           o                 o                             o     o                       o  
+                     o                 o                                                     
+                  o     o                             o                 o           o        
+                                             o                                               
+                                          o                             o                    
+               o                             o                             o     o           
+     o                 o                             o                                     
+ o     o                             o                             o                 o   
+                              o                             o                                
+                           o                             o                             o     
+o                             o                             o                             o
+```
+Maybe not ... but it is the result of repeatedly spiraling the sequence of digits into a 31 x 31 matrix, then displaying only the "zeros."
+</blockquote>''
+===Pola===
+
+
+====Basis====
+====Frame====
+===Form===
+====Shape====
+====Profile====
+===Node===
+====Theory====
+====Outline====
+
+==Konsep==
+===Logics===
+====Umum====
+====Khusus====
+===System===
+====Filosofi====
+====Analogi====
+===Pattern===
+====Outlook====
+====Scheme====
+
+==Realisasi==
+===Korelasi===
+====Grounds====
+====Diagram====
+===Template===
+====Package====
+====Updating====
+===Delivery===
+====Branching====
+====Manuscript====
+==''Referensi''==
+
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[30#Manuscript|:arrow_backward:]] [[30#Manuscript|Prev]]</th>
+      <th>[[0#Manuscript|:repeat:]] [[0#Manuscript|Base]]</th>
+      <th>[[32#Manuscript|Next]] [[32#Manuscript|:arrow_forward:]]</th>
+      <th>[[123#Manuscript|Last]] [[123#Manuscript|:fast_forward:]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/chetabahana/wpt/wiki]]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[31#table-of-contents|wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </tbody>
+</table>
