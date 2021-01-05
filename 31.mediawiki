@@ -27,7 +27,7 @@ __TOC__
 
 ; 114 = 111 + 3
 
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/wpt/wiki]]
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/iqro/wiki/5#Skema]]
 
 [[Bentuk#Skema|<img src=https://user-images.githubusercontent.com/36441664/103138448-52883980-4705-11eb-85e6-5128c632f612.png>]]
 
@@ -89,6 +89,7 @@ o                             o                             o                   
 ```
 Maybe not ... but it is the result of repeatedly spiraling the sequence of digits into a 31 x 31 matrix, then displaying only the "zeros."
 </blockquote>''
+
 ===Pola===
 
 
